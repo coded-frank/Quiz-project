@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Quiz Game</title>
     <link rel="stylesheet" href="style.css">
     <script src="app.js"></script>
 </head>
@@ -16,17 +16,17 @@
         <p>Test your knowledge with this fun questions</p>
         <button id="start btn">Start Quiz</button>
     </div>
-    <div class="screen" id="Quiz-screen">
-        <div class="Quiz-header">
-        <h2 id="Questiion-text">Question goes here</h2>
-        <div class="Quiz-info">
-        <p>Question<span id="Current-Question"> 1 </span> of <span> 5</span></p>
+    <div class="screen" id="quiz-screen">
+        <div class="quiz-header">
+        <h2 id="questiion-text">Question goes here</h2>
+        <div class="quiz-info">
+        <p>Question<span id="current-Question"> 1 </span> of <span id="total-questions"> 5</span></p>
         <p> Score: <span id="score">0</span></p>
         </div>
         </div>
 
-        <div id="Answer-container" class="Answer-container">
-            <!==Answers will be shown later==!>
+        <div id="answers-container" class="answers-container">
+            <!-- Answers will be shown later==!-->
         </div>
 
         <div class="progress-bar">
@@ -35,16 +35,16 @@
          </div>
 
          <div id="result-screen" class="screen">
-            <h1>Quiz result</h1>
+            <h1>Quiz Results</h1>
             <div class="result-info">
                 <p>
                     You scored <span id="Final-score">0</span> Out of <span id="max-score">5</span>
                 </p>
 
-                <div class="result-message">Keep studying you'll get better!</div>
+                <div id="result-message">Good job!</div>
             </div>
 
-           <button id="Restart-btn"> Restart Quiz </button>
+           <button id="restart-btn"> Restart Quiz </button>
 
          </div>
 
